@@ -15,6 +15,12 @@ splot 'SubMachine_Cross_Section.txt' using 1:2:3:4 with points palette pointsize
 
 Internally, SubMachine rotates this plane (in the 3-D space) and creates the 2-D figure(s) as outputs. 
 
+---
+
+**Note:** SubMachine uses VTK libraries to read and slice the 3-D models, and the resulting cross-section is **360-wide**. Internally, SubMachine does two rotations and masks out the region outside the bounds defined by the user in the ["Cross-sections" webpage](https://www.earth.ox.ac.uk/~smachine/cgi/index.php?page=cross_section).
+
+---
+
 The conversion from lat-lon to xyz is done by the following python function:
 
 ```python
@@ -61,6 +67,6 @@ depth = 6371.0 - rxyz
 ```
 4. Define an (ir)regular grid
 5. Project the values from ‘SubMachine_Cross_Section.txt’ file into the grid in step 4.
-6. Plot the grid in GMT/Python/….
+6. Plot the grid in GMT/Python/….  
 
 I hope that makes sense. Please let me know (preferably in Issues) if I should clarify anything.
