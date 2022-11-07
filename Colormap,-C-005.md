@@ -1,4 +1,4 @@
-For this, we create a variable `cmap` (this is what we use in, e.g., `.pcolor` method):
+The colormap is called `cmap` and can be used, for example, in `.pcolor` method. It is defined as:
 
 ```python
         cmap = _get_colormap({
@@ -18,6 +18,8 @@ For this, we create a variable `cmap` (this is what we use in, e.g., `.pcolor` m
      },
           "colormap_custom", sel_cmap_numb, divide_by=1.)
 ```
+
+In the above code:
 
 - `sel_cmap_numb`: Number of discrete colours
 - `_get_colormap` is defined as:
@@ -48,3 +50,4 @@ def _get_colormap(colors, colormap_name, num_colors, divide_by=255.):
     return LinearSegmentedColormap(colormap_name, cmap_dict, num_colors)
 ```
 
+That is it!
