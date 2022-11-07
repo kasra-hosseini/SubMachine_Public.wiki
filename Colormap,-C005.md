@@ -1,4 +1,4 @@
-In the python code, we call the colormap `C-005` as `cmap` which can then be used, for example, in `.pcolor` method. 
+In the Python code, we call the colormap `C-005` as `cmap` which can then be used, for example, in `.pcolor` method. 
 
 It is defined as:
 
@@ -23,8 +23,8 @@ It is defined as:
 
 In the above code:
 
-- `sel_cmap_numb`: Number of discrete colours
-- `_get_colormap` is defined as:
+- `sel_cmap_numb`: Number of discrete colours (see SubMachine options)
+- `_get_colormap` function is defined as:
 
 ```python
 # -----------_get_colormap--------------------
