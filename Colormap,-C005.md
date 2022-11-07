@@ -1,4 +1,6 @@
-The colormap is called `cmap` and can be used, for example, in `.pcolor` method. It is defined as:
+In the python code, we call the colormap `C-005` as `cmap` which can then be used, for example, in `.pcolor` method. 
+
+It is defined as:
 
 ```python
         cmap = _get_colormap({
